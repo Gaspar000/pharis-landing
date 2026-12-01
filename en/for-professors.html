@@ -2478,7 +2478,7 @@
           <p class="pf-lead reveal" data-delay="2">Pharis reads your groups' LMS activity every day and tells you who is starting to drift away, why and what to do this week. You decide.</p>
         </div>
         <div class="rv-visual pf-visual reveal" data-delay="2">
-              <div class="rv-window" aria-hidden="true"><div class="rv-bar"><i></i><i></i><i></i><span>My groups &middot; Cost Accounting I</span></div><div class="rv-body"><div class="rv-head"><b>Diego Ramírez</b><span class="rv-pill rv-pill--red">High risk</span></div><div class="rv-score"><b>82</b><small>/100</small></div><ul class="rv-reasons"><li>Has not logged in to the course in 9 days.</li><li>Average on submitted work is below 60.</li></ul><div class="rv-action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Schedule 10 minutes with this student this week.</span></div><div class="rv-btns"><span class="rv-btn">Message</span><span class="rv-btn rv-btn--ghost">Refer to tutoring</span></div></div></div>
+              <div class="rv-window" aria-hidden="true"><div class="rv-bar"><i></i><i></i><i></i><span>My groups &middot; Cost Accounting I</span></div><div class="rv-body"><div class="rv-head"><b>Diego Ramírez</b><span class="rv-pill rv-pill--red">High risk</span></div><div class="rv-score"><b>82</b><small>/100</small></div><ul class="rv-reasons"><li>Has not logged in to the course in 9 days.</li><li>Logs in far less than their group: 4 of 28 days, versus 15.</li></ul><div class="rv-action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Schedule 10 minutes with this student this week.</span></div><div class="rv-btns"><span class="rv-btn">Message</span><span class="rv-btn rv-btn--ghost">Refer to tutoring</span></div></div></div>
               <p class="rv-note">Illustrated example, fictional data.</p>
         </div>
       </div>
@@ -2496,7 +2496,7 @@
     <section class="section on-light" id="profesor">
       <div class="container">
         <h2 class="section-title reveal" data-delay="1">The dashboard your LMS doesn't give you.</h2>
-        <p class="section-sub reveal" data-delay="2">Pharis turns each student's daily work into actionable teaching analytics, without asking you for an extra hour.</p>
+        <p class="section-sub reveal" data-delay="2">Pharis turns each student's daily work into clear information on who needs help and what to do, without asking you for an extra hour.</p>
         <div class="prof-showcase" id="prof-showcase">
           <ul class="prof-benefits reveal" data-delay="1">
             <li>
@@ -2565,9 +2565,9 @@
                       <span class="pm-risk-vs">↑ +12% this week</span>
                     </div>
                     <div class="pm-stat">
-                      <div class="pm-stat-hd"><span class="pm-stat-label">Average</span><span class="pm-stat-value pm-stat-value--red">54%</span></div>
-                      <div class="pm-bar pm-bar--red"><i style="--fill:54%"></i></div>
-                      <div class="pm-vs pm-vs--red">↓ 16 points below the group average</div>
+                      <div class="pm-stat-hd"><span class="pm-stat-label">Average</span><span class="pm-stat-value pm-stat-value--amber">64%</span></div>
+                      <div class="pm-bar pm-bar--amber"><i style="--fill:64%"></i></div>
+                      <div class="pm-vs">↓ 6 points below the group average</div>
                     </div>
                     <div class="pm-stat">
                       <div class="pm-stat-hd"><span class="pm-stat-label">Days with access (28 days)</span><span class="pm-stat-value">4</span></div>
@@ -2582,7 +2582,7 @@
                       <div class="pm-motivos-titulo">Why they are at risk</div>
                       <ul class="pm-reasons">
                         <li>Has not logged in to the course in 9 days.</li>
-                        <li>Average on submitted work is below 60.</li>
+                        <li>Logs in far less than their group: 4 of 28 days, versus 15.</li>
                       </ul>
                     </div>
                     <div class="pm-action"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18M9 15l2 2 4-4"/></svg><span>Schedule 10 minutes with this student this week.</span></div>
@@ -4114,7 +4114,7 @@
         grupos: {
           alumno: "Knows which course you are in and what is being covered.",
           profesor: "Your student list by class, live.",
-          direccion: "Pharis adoption by professor and course.",
+          direccion: "How many students use Pharis, by professor and course.",
         },
         tareas: {
           alumno: "Guides you through the assignment without giving you the answer.",
@@ -4123,7 +4123,7 @@
         rubricas: {
           alumno: "Knows what the rubric asks for before you turn it in.",
           profesor: "Reviews every submission against the rubric and leaves questions to guide your judgment.",
-          direccion: "Grading speed and coverage by class.",
+          direccion: "Days to grade and graded submissions by class.",
         },
       };
       const KEYS = Object.keys(USES);
